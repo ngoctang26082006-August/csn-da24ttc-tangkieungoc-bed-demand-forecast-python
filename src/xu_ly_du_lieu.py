@@ -1,23 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-LOC, LAM SACH, DICH SANG TIENG VIET VA TAO BO DU LIEU MO HINH (GOP 1 FILE)
-De tai: "Phan tich nhu cau su dung giuong benh va du bao luong benh nhan nhap vien khan cap"
-
-Cach dung:
-  1. Cai thu vien:  pip install pandas numpy holidays
-  2. Dat 3 file CSV vao thu muc setup/ cua repo, doi ten thanh:
-       patients.csv        (ho so benh nhan)
-       bed_occupancy.csv   (ty le lap day giuong benh)
-       ae_2010_2020.csv    (so lieu cap cuu/nhap vien 2010-2020)
-  3. Chay tu thu muc goc cua repo:  python scr/xu_ly_du_lieu.py
-     (hoac mo bang VS Code va bam "Run Cell" o tung o "# %%")
-
-Cac buoc:
-  Muc 1-5  : loc va lam sach du lieu (file *_clean.csv, ae_monthly.csv, ae_benhvien.csv, daily_patients.csv)
-  Muc 6-9  : dich sang tieng Viet (file *_vi.csv), them yeu to ngay le/cuoi tuan/mua, thong ke nhanh
-  Muc 10   : tao bo du lieu cho mo hinh (setup/du_lieu_mo_hinh.csv) - FILE CHINH de huan luyen
-             ARIMA / Prophet / Random Forest / XGBoost
-"""
 
 # %% 0. Thu vien va duong dan
 from pathlib import Path
