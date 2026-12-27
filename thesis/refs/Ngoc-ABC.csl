@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" default-locale="en-US">
+  <info>
+    <title>Ngoc ABC - So trong ngoac vuong</title>
+    <id>http://www.zotero.org/styles/ngoc-abc-da24ttc-numeric</id>
+    <link href="http://www.zotero.org/styles/ngoc-abc-da24ttc-numeric" rel="self"/>
+    <category citation-format="numeric"/>
+    <updated>2026-12-25T00:00:00+00:00</updated>
+  </info>
+  <macro name="authors">
+    <names variable="author">
+      <name initialize-with=". " and="text" delimiter=", " delimiter-precedes-last="contextual"/>
+      <substitute><names variable="editor"/><text variable="publisher"/></substitute>
+    </names>
+  </macro>
+  <macro name="details">
+    <group delimiter=", ">
+      <choose>
+        <if type="book"><text variable="title" font-style="italic"/><number variable="edition" form="ordinal" suffix=" ed."/></if>
+        <else><text variable="title" quotes="true"/><text variable="container-title" font-style="italic"/></else>
+      </choose>
+      <text variable="volume" prefix="vol. "/>
+      <text variable="issue" prefix="no. "/>
+      <group delimiter=": "><text variable="publisher-place"/><text variable="publisher"/></group>
+      <text variable="section" prefix="chương "/>
+      <group delimiter=" "><label variable="page" form="short"/><text variable="page"/></group>
+      <date variable="issued"><date-part name="year"/></date>
+    </group>
+  </macro>
+  <citation>
+    <sort><key variable="citation-number"/></sort>
+    <layout delimiter=", "><group prefix="[" suffix="]" delimiter=", "><text variable="citation-number"/><group delimiter=" "><label variable="locator" form="short"/><text variable="locator"/></group></group></layout>
+  </citation>
+  <bibliography second-field-align="flush" et-al-min="7" et-al-use-first="1" entry-spacing="1" line-spacing="1">
+    <sort><key variable="author"/><key variable="issued"/><key variable="title"/></sort>
+    <layout>
+      <text variable="citation-number" prefix="[" suffix="]"/>
+      <group delimiter=". ">
+        <group delimiter=", "><text macro="authors"/><text macro="details"/></group>
+        <choose>
+          <if variable="DOI"><text variable="DOI" prefix="doi: " suffix="."/></if>
+          <else-if variable="URL">
+            <group delimiter=". ">
+              <date variable="accessed" prefix="Accessed: "><date-part name="month" form="short" suffix=" "/><date-part name="day" suffix=", "/><date-part name="year"/></date>
+              <text variable="URL" prefix="[Online]. Available: "/>
+            </group>
+          </else-if>
+        </choose>
+      </group>
+    </layout>
+  </bibliography>
+</style>

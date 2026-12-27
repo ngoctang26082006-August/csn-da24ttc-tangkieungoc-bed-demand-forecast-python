@@ -1,0 +1,122 @@
+TY  - JOUR
+TI  - Predicting emergency department admissions
+AU  - Boyle, Justin
+AU  - Jessup, Melanie
+AU  - Crilly, Julia
+AU  - Green, David
+AU  - Lind, James
+AU  - Wallis, Marianne
+AU  - Miller, Peter
+AU  - Fitzgerald, Gerard
+JO  - Emergency Medicine Journal
+VL  - 29
+IS  - 5
+SP  - 358
+EP  - 365
+PY  - 2012
+DO  - 10.1136/emj.2010.103531
+ER  - 
+
+TY  - BOOK
+TI  - Forecasting: Principles and Practice
+AU  - Hyndman, R. J.
+AU  - Athanasopoulos, G.
+PY  - 2021
+ET  - 3
+CY  - Melbourne, Australia
+PB  - OTexts
+UR  - https://otexts.com/fpp3/
+Y2  - 2026/12/18/
+ER  - 
+
+TY  - JOUR
+TI  - Forecasting daily patient volumes in the emergency department
+AU  - Jones, S. S.
+AU  - Thomas, A.
+AU  - Evans, R. S.
+AU  - Welch, S. J.
+AU  - Haug, P. J.
+AU  - Snow, G. L.
+JO  - Academic Emergency Medicine
+VL  - 15
+IS  - 2
+SP  - 159
+EP  - 170
+PY  - 2008
+DO  - 10.1111/j.1553-2712.2007.00032.x
+ER  - 
+
+TY  - RPRT
+TI  - Hospital aggregates: Curative (acute) care
+AU  - OECD
+PY  - 2025
+PB  - OECD
+T2  - OECD Health Statistics 2025, Definitions, Sources and Methods
+SP  - 1
+UR  - https://stats.oecd.org/wbos/fileview2.aspx?IDFile=efc0d5e1-1350-4d26-a1ff-7d17533dede5
+Y2  - 2026/12/18/
+ER  - 
+
+TY  - CHAP
+TI  - Phân tích dữ liệu chuỗi thời gian
+AU  - Phan, Thị Phương Nam
+T2  - Bài giảng Thống kê và Phân tích dữ liệu
+PB  - Khoa Công nghệ Thông tin, Trường Kỹ thuật và Công nghệ, Đại học Trà Vinh
+SP  - 249
+EP  - 264
+SE  - 8
+ER  - 
+
+TY  - JOUR
+TI  - Predicting hospital emergency department visits accurately: A systematic review
+AU  - Silva, E.
+AU  - Pereira, M. F.
+AU  - Vieira, J. T.
+AU  - Ferreira-Coimbra, J.
+AU  - Henriques, M.
+AU  - Rodrigues, N. F.
+JO  - The International Journal of Health Planning and Management
+VL  - 38
+IS  - 4
+SP  - 904
+EP  - 917
+PY  - 2023
+DO  - 10.1002/hpm.3629
+ER  - 
+
+TY  - JOUR
+TI  - Out-of-sample tests of forecasting accuracy: An analysis and review
+AU  - Tashman, L. J.
+JO  - International Journal of Forecasting
+VL  - 16
+IS  - 4
+SP  - 437
+EP  - 450
+PY  - 2000
+DO  - 10.1016/S0169-2070(00)00065-0
+ER  - 
+
+TY  - JOUR
+TI  - A systematic review of models for forecasting the number of emergency department visits
+AU  - Wargon, M.
+AU  - Guidet, B.
+AU  - Hoang, T. D.
+AU  - Hejblum, G.
+JO  - Emergency Medicine Journal
+VL  - 26
+IS  - 6
+SP  - 395
+EP  - 399
+PY  - 2009
+DO  - 10.1136/emj.2008.062380
+ER  - 
+
+TY  - DATA
+TI  - Hospital Beds Management
+AU  - Zhu, W.
+PB  - Kaggle
+M3  - Bộ dữ liệu mô phỏng
+KW  - jaderz
+UR  - https://www.kaggle.com/datasets/jaderz/hospital-beds-management
+Y2  - 2026/12/18/
+ER  - 
