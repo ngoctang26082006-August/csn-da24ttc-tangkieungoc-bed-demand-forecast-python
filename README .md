@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Sinh viên thực hiện** | Tăng Kiều Ngọc |
-| **MSSV** | 10124246 |
+| **MSSV** | 110124246 |
 | **Lớp** | DA24TTC |
 | **Giảng viên hướng dẫn** | ThS. Phan Thị Phương Nam |
 | **Email** | ngoctang.26082006@gmail.com |
